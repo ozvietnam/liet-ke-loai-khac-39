@@ -1,0 +1,622 @@
+{"id": "bieu:39#1", "text": "Plastic và các sản phẩm bằng plastic"}
+{"id": "bieu:3901#1", "text": "Các polyme từ etylen, dạng nguyên sinh"}
+{"id": "bieu:390110#1", "text": "- Polyetylen có trọng lượng riêng dưới 0,94:"}
+{"id": "bieu:3901101#1", "text": "- - Dạng lỏng hoặc dạng nhão:"}
+{"id": "bieu:39011012#1", "text": "- - - Polyetylen chứa các monomer alpha-olefin từ 5% trở xuống (SEN)"}
+{"id": "bieu:39011019#1", "text": "- - - Loại khác"}
+{"id": "bieu:3901109#1", "text": "- - Loại khác:"}
+{"id": "bieu:39011092#1", "text": "- - - Polyetylen chứa các monomer alpha-olefin từ 5% trở xuống (SEN)"}
+{"id": "bieu:39011099#1", "text": "- - - Loại khác"}
+{"id": "bieu:390120#1", "text": "- Polyetylen có trọng lượng riêng từ 0,94 trở lên"}
+{"id": "bieu:39012000#1", "text": "- Polyetylen có trọng lượng riêng từ 0,94 trở lên"}
+{"id": "bieu:390130#1", "text": "- Các copolyme etylen-vinyl axetat"}
+{"id": "bieu:39013000#1", "text": "- Các copolyme etylen-vinyl axetat"}
+{"id": "bieu:390140#1", "text": "- Các copolyme etylene-alpha-olefin, có trọng lượng riêng dưới 0,94"}
+{"id": "bieu:39014000#1", "text": "- Các copolyme etylene-alpha-olefin, có trọng lượng riêng dưới 0,94"}
+{"id": "bieu:390190#1", "text": "- Loại khác:"}
+{"id": "bieu:39019040#1", "text": "- - Dạng phân tán(SEN)"}
+{"id": "bieu:39019090#1", "text": "- - Loại khác"}
+{"id": "bieu:3902#1", "text": "Các polyme từ propylen hoặc từ các olefin khác, dạng nguyên sinh"}
+{"id": "bieu:390210#1", "text": "- Polypropylen:"}
+{"id": "bieu:39021030#1", "text": "- - Dạng phân tán(SEN)"}
+{"id": "bieu:39021040#1", "text": "- - Dạng hạt, viên, hạt cườm, vẩy, mảnh và các dạng tương tự (SEN)"}
+{"id": "bieu:39021090#1", "text": "- - Loại khác"}
+{"id": "bieu:390220#1", "text": "- Polyisobutylen"}
+{"id": "bieu:39022000#1", "text": "- Polyisobutylen"}
+{"id": "bieu:390230#1", "text": "- Các copolyme propylen:"}
+{"id": "bieu:39023030#1", "text": "- - Dạng lỏng hoặc dạng nhão"}
+{"id": "bieu:39023090#1", "text": "- - Loại khác"}
+{"id": "bieu:390290#1", "text": "- Loại khác:"}
+{"id": "bieu:39029010#1", "text": "- - Polypropylen đã clo hóa dùng để sản xuất mực in(SEN)"}
+{"id": "bieu:39029090#1", "text": "- - Loại khác"}
+{"id": "bieu:3903#1", "text": "Các polyme từ styren, dạng nguyên sinh"}
+{"id": "bieu:39031#1", "text": "- Polystyren:"}
+{"id": "bieu:390311#1", "text": "- - Loại giãn nở được:"}
+{"id": "bieu:39031110#1", "text": "- - - Dạng hạt(SEN)"}
+{"id": "bieu:39031190#1", "text": "- - - Loại khác"}
+{"id": "bieu:390319#1", "text": "- - Loại khác:"}
+{"id": "bieu:39031910#1", "text": "- - - Dạng phân tán(SEN)"}
+{"id": "bieu:39031920#1", "text": "- - - Dạng hạt, viên, hạt cườm, vẩy, mảnh và các dạng tương tự (SEN)"}
+{"id": "bieu:39031990#1", "text": "- - - Loại khác"}
+{"id": "bieu:390320#1", "text": "- Các copolyme styren-acrylonitril (SAN):"}
+{"id": "bieu:39032040#1", "text": "- - Dạng phân tán trong môi trường nước"}
+{"id": "bieu:39032050#1", "text": "- - Dạng phân tán trong môi trường không chứa nước"}
+{"id": "bieu:39032090#1", "text": "- - Loại khác"}
+{"id": "bieu:390330#1", "text": "- Các copolyme acrylonitril-butadien-styren (ABS):"}
+{"id": "bieu:39033040#1", "text": "- - Dạng phân tán trong môi trường nước"}
+{"id": "bieu:39033050#1", "text": "- - Dạng phân tán trong môi trường không chứa nước"}
+{"id": "bieu:39033060#1", "text": "- - Dạng hạt(SEN)"}
+{"id": "bieu:39033090#1", "text": "- - Loại khác"}
+{"id": "bieu:390390#1", "text": "- Loại khác:"}
+{"id": "bieu:39039030#1", "text": "- - Dạng phân tán(SEN)"}
+{"id": "bieu:3903909#1", "text": "- - Loại khác:"}
+{"id": "bieu:39039091#1", "text": "- - - Các polyme từ styren chịu lực, có độ bền va đập bằng phương pháp Izod nhỏ hơn 80 J/m ở 23oC (SEN)"}
+{"id": "bieu:39039099#1", "text": "- - - Loại khác"}
+{"id": "bieu:3904#1", "text": "Các polyme từ vinyl clorua hoặc từ các olefin đã halogen hóa khác, dạng nguyên sinh"}
+{"id": "bieu:390410#1", "text": "- Poly (vinyl clorua), chưa pha trộn với bất kỳ chất nào khác:"}
+{"id": "bieu:39041010#1", "text": "- - Các polyme đồng nhất, sản xuất theo công nghệ huyền phù"}
+{"id": "bieu:3904109#1", "text": "- - Loại khác:"}
+{"id": "bieu:39041091#1", "text": "- - - Dạng hạt(SEN)"}
+{"id": "bieu:39041092#1", "text": "- - - Dạng bột"}
+{"id": "bieu:39041099#1", "text": "- - - Loại khác"}
+{"id": "bieu:39042#1", "text": "- Poly (vinyl clorua) khác:"}
+{"id": "bieu:390421#1", "text": "- - Chưa hóa dẻo:"}
+{"id": "bieu:39042110#1", "text": "- - - Dạng hạt(SEN)"}
+{"id": "bieu:39042120#1", "text": "- - - Dạng bột"}
+{"id": "bieu:39042190#1", "text": "- - - Loại khác"}
+{"id": "bieu:390422#1", "text": "- - Đã hóa dẻo:"}
+{"id": "bieu:39042210#1", "text": "- - - Dạng phân tán(SEN)"}
+{"id": "bieu:39042220#1", "text": "- - - Dạng hạt(SEN)"}
+{"id": "bieu:39042230#1", "text": "- - - Dạng bột"}
+{"id": "bieu:39042290#1", "text": "- - - Loại khác"}
+{"id": "bieu:390430#1", "text": "- Các copolyme vinyl clorua-vinyl axetat:"}
+{"id": "bieu:39043010#1", "text": "- - Dạng hạt(SEN)"}
+{"id": "bieu:39043020#1", "text": "- - Dạng bột"}
+{"id": "bieu:39043090#1", "text": "- - Loại khác"}
+{"id": "bieu:390440#1", "text": "- Các copolyme vinyl clorua khác:"}
+{"id": "bieu:39044010#1", "text": "- - Dạng hạt(SEN)"}
+{"id": "bieu:39044020#1", "text": "- - Dạng bột"}
+{"id": "bieu:39044090#1", "text": "- - Loại khác"}
+{"id": "bieu:390450#1", "text": "- Các polyme vinyliden clorua:"}
+{"id": "bieu:39045040#1", "text": "- - Dạng phân tán(SEN)"}
+{"id": "bieu:39045050#1", "text": "- - Dạng hạt(SEN)"}
+{"id": "bieu:39045060#1", "text": "- - Dạng bột"}
+{"id": "bieu:39045090#1", "text": "- - Loại khác"}
+{"id": "bieu:39046#1", "text": "- Các floro-polyme:"}
+{"id": "bieu:390461#1", "text": "- - Polytetrafloroetylen:"}
+{"id": "bieu:39046110#1", "text": "- - - Dạng hạt(SEN)"}
+{"id": "bieu:39046120#1", "text": "- - - Dạng bột"}
+{"id": "bieu:39046190#1", "text": "- - - Loại khác"}
+{"id": "bieu:390469#1", "text": "- - Loại khác:"}
+{"id": "bieu:39046930#1", "text": "- - - Dạng phân tán(SEN)"}
+{"id": "bieu:39046940#1", "text": "- - - Dạng hạt(SEN)"}
+{"id": "bieu:39046950#1", "text": "- - - Dạng bột"}
+{"id": "bieu:39046990#1", "text": "- - - Loại khác"}
+{"id": "bieu:390490#1", "text": "- Loại khác:"}
+{"id": "bieu:39049030#1", "text": "- - Dạng phân tán(SEN)"}
+{"id": "bieu:39049040#1", "text": "- - Dạng hạt(SEN)"}
+{"id": "bieu:39049050#1", "text": "- - Dạng bột"}
+{"id": "bieu:39049090#1", "text": "- - Loại khác"}
+{"id": "bieu:3905#1", "text": "Các polyme từ vinyl axetat hoặc từ các vinyl este khác, dạng nguyên sinh; các polyme vinyl khác ở dạng nguyên sinh"}
+{"id": "bieu:39051#1", "text": "- Poly (vinyl axetat):"}
+{"id": "bieu:390512#1", "text": "- - Dạng phân tán trong môi trường nước"}
+{"id": "bieu:39051200#1", "text": "- - Dạng phân tán trong môi trường nước"}
+{"id": "bieu:390519#1", "text": "- - Loại khác:"}
+{"id": "bieu:39051910#1", "text": "- - - Dạng lỏng hoặc dạng nhão"}
+{"id": "bieu:39051990#1", "text": "- - - Loại khác"}
+{"id": "bieu:39052#1", "text": "- Các copolyme vinyl axetat:"}
+{"id": "bieu:390521#1", "text": "- - Dạng phân tán trong môi trường nước"}
+{"id": "bieu:39052100#1", "text": "- - Dạng phân tán trong môi trường nước"}
+{"id": "bieu:390529#1", "text": "- - Loại khác"}
+{"id": "bieu:39052900#1", "text": "- - Loại khác"}
+{"id": "bieu:390530#1", "text": "- Poly (vinyl alcohol), có hoặc không chứa các nhóm axetat chưa thủy phân:"}
+{"id": "bieu:39053010#1", "text": "- - Dạng phân tán(SEN)"}
+{"id": "bieu:39053090#1", "text": "- - Loại khác"}
+{"id": "bieu:39059#1", "text": "- Loại khác:"}
+{"id": "bieu:390591#1", "text": "- - Các copolyme:"}
+{"id": "bieu:39059110#1", "text": "- - - Dạng phân tán(SEN)"}
+{"id": "bieu:39059190#1", "text": "- - - Loại khác"}
+{"id": "bieu:390599#1", "text": "- - Loại khác:"}
+{"id": "bieu:39059910#1", "text": "- - - Dạng phân tán trong môi trường nước"}
+{"id": "bieu:39059920#1", "text": "- - - Dạng phân tán trong môi trường không chứa nước"}
+{"id": "bieu:39059990#1", "text": "- - - Loại khác"}
+{"id": "bieu:3906#1", "text": "Các polyme acrylic dạng nguyên sinh"}
+{"id": "bieu:390610#1", "text": "- Poly (metyl metacrylat):"}
+{"id": "bieu:39061010#1", "text": "- - Dạng phân tán(SEN)"}
+{"id": "bieu:39061090#1", "text": "- - Loại khác"}
+{"id": "bieu:390690#1", "text": "- Loại khác:"}
+{"id": "bieu:39069020#1", "text": "- - Dạng phân tán(SEN)"}
+{"id": "bieu:3906909#1", "text": "- - Loại khác:"}
+{"id": "bieu:39069092#1", "text": "- - - Natri polyacrylat"}
+{"id": "bieu:39069099#1", "text": "- - - Loại khác"}
+{"id": "bieu:3907#1", "text": "Các polyaxetal, các polyete khác và nhựa epoxit, dạng nguyên sinh; các polycarbonat, nhựa alkyd, các este polyallyl và các polyeste khác, dạng nguyên sinh"}
+{"id": "bieu:390710#1", "text": "- Các polyaxetal"}
+{"id": "bieu:39071000#1", "text": "- Các polyaxetal"}
+{"id": "bieu:39072#1", "text": "- Các polyete khác:"}
+{"id": "bieu:390721#1", "text": "- - Bis(polyoxyethylene) methylphosphonate"}
+{"id": "bieu:39072100#1", "text": "- - Bis(polyoxyethylene) methylphosphonate"}
+{"id": "bieu:390729#1", "text": "- - Loại khác:"}
+{"id": "bieu:39072910#1", "text": "- - - Polytetrametylen ete glycol"}
+{"id": "bieu:39072990#1", "text": "- - - Loại khác"}
+{"id": "bieu:390730#1", "text": "- Nhựa epoxit:"}
+{"id": "bieu:39073020#1", "text": "- - Loại dùng để phủ, dạng bột(SEN)"}
+{"id": "bieu:39073030#1", "text": "- - Dạng lỏng hoặc dạng nhão"}
+{"id": "bieu:39073090#1", "text": "- - Loại khác"}
+{"id": "bieu:390740#1", "text": "- Các polycarbonat"}
+{"id": "bieu:39074000#1", "text": "- Các polycarbonat"}
+{"id": "bieu:390750#1", "text": "- Nhựa alkyd:"}
+{"id": "bieu:39075010#1", "text": "- - Dạng lỏng hoặc dạng nhão"}
+{"id": "bieu:39075090#1", "text": "- - Loại khác"}
+{"id": "bieu:39076#1", "text": "- Poly (etylen terephthalat):"}
+{"id": "bieu:390761#1", "text": "- - Có chỉ số độ nhớt từ 78 ml/g trở lên"}
+{"id": "bieu:39076100#1", "text": "- - Có chỉ số độ nhớt từ 78 ml/g trở lên"}
+{"id": "bieu:390769#1", "text": "- - Loại khác:"}
+{"id": "bieu:39076910#1", "text": "- - - Dạng hạt và các dạng tương tự (SEN)"}
+{"id": "bieu:39076990#1", "text": "- - - Loại khác"}
+{"id": "bieu:390770#1", "text": "- Poly(lactic axit)"}
+{"id": "bieu:39077000#1", "text": "- Poly(lactic axit)"}
+{"id": "bieu:39079#1", "text": "- Các polyeste khác:"}
+{"id": "bieu:390791#1", "text": "- - Chưa no:"}
+{"id": "bieu:39079120#1", "text": "- - - Dạng hạt và các dạng tương tự (SEN)"}
+{"id": "bieu:39079130#1", "text": "- - - Dạng lỏng hoặc dạng nhão"}
+{"id": "bieu:39079190#1", "text": "- - - Loại khác"}
+{"id": "bieu:390799#1", "text": "- - Loại khác:"}
+{"id": "bieu:39079940#1", "text": "- - - Loại dùng để phủ, dạng bột(SEN)"}
+{"id": "bieu:39079950#1", "text": "- - - Các copolyme polyeste thơm tinh thể lỏng nhiệt dẻo (SEN)"}
+{"id": "bieu:39079960#1", "text": "- - - Polybutylene succinate (PBS)(SEN)"}
+{"id": "bieu:39079990#1", "text": "- - - Loại khác"}
+{"id": "bieu:3908#1", "text": "Các polyamide dạng nguyên sinh"}
+{"id": "bieu:390810#1", "text": "- Polyamide-6, -11, -12, -6,6, -6,9, -6,10 hoặc -6,12:"}
+{"id": "bieu:39081010#1", "text": "- - Polyamide-6"}
+{"id": "bieu:39081090#1", "text": "- - Loại khác"}
+{"id": "bieu:390890#1", "text": "- Loại khác"}
+{"id": "bieu:39089000#1", "text": "- Loại khác"}
+{"id": "bieu:3909#1", "text": "Nhựa amino, nhựa phenolic và các polyurethan, dạng nguyên sinh"}
+{"id": "bieu:390910#1", "text": "- Nhựa ure; nhựa thioure:"}
+{"id": "bieu:39091010#1", "text": "- - Hợp chất dùng để đúc"}
+{"id": "bieu:39091090#1", "text": "- - Loại khác"}
+{"id": "bieu:390920#1", "text": "- Nhựa melamin:"}
+{"id": "bieu:39092010#1", "text": "- - Hợp chất dùng để đúc"}
+{"id": "bieu:39092090#1", "text": "- - Loại khác"}
+{"id": "bieu:39093#1", "text": "- Nhựa amino khác:"}
+{"id": "bieu:390931#1", "text": "- - Poly(methylene phenyl isocyanate) (MDI thô, polymeric MDI) :"}
+{"id": "bieu:39093110#1", "text": "- - - Loại dùng để đúc"}
+{"id": "bieu:39093190#1", "text": "- - - Loại khác"}
+{"id": "bieu:390939#1", "text": "- - Loại khác:"}
+{"id": "bieu:39093910#1", "text": "- - - Hợp chất dùng để đúc"}
+{"id": "bieu:3909399#1", "text": "- - - Loại khác:"}
+{"id": "bieu:39093991#1", "text": "- - - - Nhựa glyoxal monourein(SEN)"}
+{"id": "bieu:39093999#1", "text": "- - - - Loại khác"}
+{"id": "bieu:390940#1", "text": "- Nhựa phenolic:"}
+{"id": "bieu:39094010#1", "text": "- - Hợp chất dùng để đúc trừ phenol formaldehyt"}
+{"id": "bieu:39094090#1", "text": "- - Loại khác"}
+{"id": "bieu:390950#1", "text": "- Các polyurethan"}
+{"id": "bieu:39095000#1", "text": "- Các polyurethan"}
+{"id": "bieu:3910#1", "text": "Các silicon dạng nguyên sinh"}
+{"id": "bieu:391000#1", "text": "Các silicon dạng nguyên sinh"}
+{"id": "bieu:39100020#1", "text": "- Dạng phân tán và dạng hòa tan(SEN)"}
+{"id": "bieu:39100090#1", "text": "- Loại khác"}
+{"id": "bieu:3911#1", "text": "Nhựa từ dầu mỏ, nhựa cumaron-inden, polyterpen, polysulphua, polysulphon và các sản phẩm khác đã nêu trong Chú giải 3 của Chương này, chưa được chi tiết hoặc ghi ở nơi khác, dạng nguyên sinh"}
+{"id": "bieu:391110#1", "text": "- Nhựa từ dầu mỏ, nhựa cumaron, nhựa inden hoặc nhựa cumaron-inden và polyterpen"}
+{"id": "bieu:39111000#1", "text": "- Nhựa từ dầu mỏ, nhựa cumaron, nhựa inden hoặc nhựa cumaron-inden và polyterpen"}
+{"id": "bieu:391120#1", "text": "- Poly(1,3-phenylene methylphosphonate)"}
+{"id": "bieu:39112000#1", "text": "- Poly(1,3-phenylene methylphosphonate)"}
+{"id": "bieu:391190#1", "text": "- Loại khác"}
+{"id": "bieu:39119000#1", "text": "- Loại khác"}
+{"id": "bieu:3912#1", "text": "Xenlulo và các dẫn xuất hóa học của nó, chưa được chi tiết hoặc ghi ở nơi khác, dạng nguyên sinh"}
+{"id": "bieu:39121#1", "text": "- Các axetat xenlulo:"}
+{"id": "bieu:391211#1", "text": "- - Chưa hóa dẻo"}
+{"id": "bieu:39121100#1", "text": "- - Chưa hóa dẻo"}
+{"id": "bieu:391212#1", "text": "- - Đã hóa dẻo"}
+{"id": "bieu:39121200#1", "text": "- - Đã hóa dẻo"}
+{"id": "bieu:391220#1", "text": "- Các nitrat xenlulo (bao gồm cả dung dịch dạng keo):"}
+{"id": "bieu:3912201#1", "text": "- - Chưa hóa dẻo:"}
+{"id": "bieu:39122011#1", "text": "- - - Nitroxenlulo đã ngâm nước (SEN)"}
+{"id": "bieu:39122012#1", "text": "- - - Nitroxenlulo đã ngâm cồn"}
+{"id": "bieu:39122019#1", "text": "- - - Loại khác"}
+{"id": "bieu:39122020#1", "text": "- - Đã hóa dẻo"}
+{"id": "bieu:39123#1", "text": "- Các ete xenlulo:"}
+{"id": "bieu:391231#1", "text": "- - Carboxymethylcellulose và các muối của nó"}
+{"id": "bieu:39123100#1", "text": "- - Carboxymethylcellulose và các muối của nó"}
+{"id": "bieu:391239#1", "text": "- - Loại khác"}
+{"id": "bieu:39123900#1", "text": "- - Loại khác"}
+{"id": "bieu:391290#1", "text": "- Loại khác:"}
+{"id": "bieu:39129020#1", "text": "- - Dạng hạt(SEN)"}
+{"id": "bieu:39129090#1", "text": "- - Loại khác"}
+{"id": "bieu:3913#1", "text": "Polyme tự nhiên (ví dụ, axit alginic) và các polyme tự nhiên đã biến đổi (ví dụ, protein đã làm cứng, các dẫn xuất hóa học của cao su tự nhiên), chưa được chi tiết hoặc ghi ở nơi khác, dạng nguyên sinh"}
+{"id": "bieu:391310#1", "text": "- Axit alginic, các muối và este của nó"}
+{"id": "bieu:39131000#1", "text": "- Axit alginic, các muối và este của nó"}
+{"id": "bieu:391390#1", "text": "- Loại khác:"}
+{"id": "bieu:39139010#1", "text": "- - Các protein đã làm cứng"}
+{"id": "bieu:39139020#1", "text": "- - Các dẫn xuất hóa học của cao su tự nhiên"}
+{"id": "bieu:39139030#1", "text": "- - Các polyme từ tinh bột"}
+{"id": "bieu:39139090#1", "text": "- - Loại khác"}
+{"id": "bieu:3914#1", "text": "Chất trao đổi ion làm từ các polyme thuộc các nhóm từ 39.01 đến 39.13, dạng nguyên sinh"}
+{"id": "bieu:391400#1", "text": "Chất trao đổi ion làm từ các polyme thuộc các nhóm từ 39.01 đến 39.13, dạng nguyên sinh"}
+{"id": "bieu:39140000#1", "text": "Chất trao đổi ion làm từ các polyme thuộc các nhóm từ 39.01 đến 39.13, dạng nguyên sinh"}
+{"id": "bieu:3915#1", "text": "Phế liệu, phế thải và mẩu vụn, của plastic"}
+{"id": "bieu:391510#1", "text": "- Từ các polyme từ etylen:"}
+{"id": "bieu:39151010#1", "text": "- - Dạng xốp, không cứng"}
+{"id": "bieu:39151090#1", "text": "- - Loại khác"}
+{"id": "bieu:391520#1", "text": "- Từ các polyme từ styren:"}
+{"id": "bieu:39152010#1", "text": "- - Dạng xốp, không cứng"}
+{"id": "bieu:39152090#1", "text": "- - Loại khác"}
+{"id": "bieu:391530#1", "text": "- Từ các polyme từ vinyl clorua:"}
+{"id": "bieu:39153010#1", "text": "- - Dạng xốp, không cứng"}
+{"id": "bieu:39153090#1", "text": "- - Loại khác"}
+{"id": "bieu:391590#1", "text": "- Từ plastic khác:"}
+{"id": "bieu:39159010#1", "text": "- - Từ poly(etylene terephthalate)"}
+{"id": "bieu:39159020#1", "text": "- - Từ polypropylene"}
+{"id": "bieu:39159030#1", "text": "- - Từ polycarbonate"}
+{"id": "bieu:39159040#1", "text": "- - Từ các polyvinyl Acetal"}
+{"id": "bieu:39159050#1", "text": "- - Từ các nhựa phenolic; từ các nhựa amino; từ các protein đã được làm cứng; từ các dẫn xuất hóa học của cao su tự nhiên"}
+{"id": "bieu:39159090#1", "text": "- - Loại khác"}
+{"id": "bieu:3916#1", "text": "Plastic dạng sợi monofilament có kích thước mặt cắt ngang bất kỳ trên 1 mm, dạng thanh, que và các dạng hình, đã hoặc chưa gia công bề mặt, nhưng chưa gia công cách khác"}
+{"id": "bieu:391610#1", "text": "- Từ các polyme từ etylen:"}
+{"id": "bieu:39161010#1", "text": "- - Sợi monofilament"}
+{"id": "bieu:39161020#1", "text": "- - Dạng thanh, que và các dạng hình"}
+{"id": "bieu:391620#1", "text": "- Từ các polyme từ vinyl clorua:"}
+{"id": "bieu:39162010#1", "text": "- - Sợi monofilament"}
+{"id": "bieu:39162020#1", "text": "- - Dạng thanh, que và các dạng hình"}
+{"id": "bieu:391690#1", "text": "- Từ plastic khác:"}
+{"id": "bieu:3916901#1", "text": "- - Từ các polyme trùng hợp:"}
+{"id": "bieu:39169011#1", "text": "- - - Từ polypropylen"}
+{"id": "bieu:39169012#1", "text": "- - - Từ polystyren"}
+{"id": "bieu:39169019#1", "text": "- - - Loại khác"}
+{"id": "bieu:3916902#1", "text": "- - Từ các polyme trùng ngưng hoặc tái sắp xếp:"}
+{"id": "bieu:39169021#1", "text": "- - - Từ các nhựa phenolic; từ các nhựa amino"}
+{"id": "bieu:39169022#1", "text": "- - - Từ các polyamide"}
+{"id": "bieu:39169029#1", "text": "- - - Loại khác"}
+{"id": "bieu:39169030#1", "text": "- - Từ xenlulo tái sinh; từ xenlulo nitrat, xenlulo acetat và các este xenlulo, ete xenlulo và các dẫn xuất hóa học khác của xenlulo, đã hóa dẻo"}
+{"id": "bieu:39169040#1", "text": "- - Từ các protein đã được làm cứng"}
+{"id": "bieu:39169050#1", "text": "- - Từ sợi lưu hóa"}
+{"id": "bieu:39169060#1", "text": "- - Từ các dẫn xuất hóa học của cao su tự nhiên"}
+{"id": "bieu:3916909#1", "text": "- - Loại khác:"}
+{"id": "bieu:39169091#1", "text": "- - - Sợi monofilament"}
+{"id": "bieu:39169092#1", "text": "- - - Dạng thanh, que và các dạng hình"}
+{"id": "bieu:3917#1", "text": "Các loại ống, ống dẫn và ống vòi, và các phụ kiện dùng để ghép nối chúng (ví dụ, các đoạn nối, khuỷu, vành đệm), bằng plastic"}
+{"id": "bieu:391710#1", "text": "- Ruột nhân tạo (vỏ xúc xích) bằng protein đã làm cứng hoặc bằng chất liệu xenlulo:"}
+{"id": "bieu:39171010#1", "text": "- - Từ protein đã được làm cứng"}
+{"id": "bieu:39171090#1", "text": "- - Loại khác"}
+{"id": "bieu:39172#1", "text": "- Ống, ống dẫn và ống vòi, loại cứng:"}
+{"id": "bieu:391721#1", "text": "- - Bằng các polyme từ etylen"}
+{"id": "bieu:39172100#1", "text": "- - Bằng các polyme từ etylen"}
+{"id": "bieu:391722#1", "text": "- - Bằng các polyme từ propylen"}
+{"id": "bieu:39172200#1", "text": "- - Bằng các polyme từ propylen"}
+{"id": "bieu:391723#1", "text": "- - Bằng các polyme từ vinyl clorua"}
+{"id": "bieu:39172300#1", "text": "- - Bằng các polyme từ vinyl clorua"}
+{"id": "bieu:391729#1", "text": "- - Bằng plastic khác:"}
+{"id": "bieu:3917291#1", "text": "- - - Được gia công hơn mức gia công bề mặt đơn thuần:"}
+{"id": "bieu:39172911#1", "text": "- - - - Từ các polyme trùng hợp khác (SEN)"}
+{"id": "bieu:39172919#1", "text": "- - - - Loại khác (SEN)"}
+{"id": "bieu:3917292#1", "text": "- - - Loại khác:"}
+{"id": "bieu:39172921#1", "text": "- - - - Từ các polyme trùng hợp khác"}
+{"id": "bieu:39172922#1", "text": "- - - - Từ nhựa phenolic"}
+{"id": "bieu:39172923#1", "text": "- - - - Từ nhựa amino; từ protein đã được làm cứng; từ các dẫn xuất hóa học của cao su tự nhiên"}
+{"id": "bieu:39172924#1", "text": "- - - - Từ nitrat xenlulo, các acetat xenlulo và các dẫn xuất hóa học khác của xenlulo, đã hóa dẻo; từ sợi lưu hóa"}
+{"id": "bieu:39172925#1", "text": "- - - - Từ các polyme trùng ngưng hoặc tái sắp xếp khác"}
+{"id": "bieu:39172929#1", "text": "- - - - Loại khác"}
+{"id": "bieu:39173#1", "text": "- Ống, ống dẫn và ống vòi khác:"}
+{"id": "bieu:391731#1", "text": "- - Ống, ống dẫn và ống vòi, loại mềm, có áp suất bục tối thiểu là 27,6 MPa:"}
+{"id": "bieu:3917311#1", "text": "- - - Được gia công hơn mức gia công bề mặt đơn thuần:"}
+{"id": "bieu:39173111#1", "text": "- - - - Từ các polyme trùng hợp(SEN)"}
+{"id": "bieu:39173112#1", "text": "- - - - Từ nhựa amino; từ nhựa phenolic; từ sợi lưu hóa; từ các dẫn xuất hóa học của cao su tự nhiên (SEN)"}
+{"id": "bieu:39173119#1", "text": "- - - - Loại khác (SEN)"}
+{"id": "bieu:3917312#1", "text": "- - - Loại khác:"}
+{"id": "bieu:39173121#1", "text": "- - - - Từ các polyme trùng hợp"}
+{"id": "bieu:39173123#1", "text": "- - - - Từ nhựa amino; từ nhựa phenolic; từ các dẫn xuất hóa học của cao su tự nhiên"}
+{"id": "bieu:39173124#1", "text": "- - - - Từ sợi lưu hóa"}
+{"id": "bieu:39173125#1", "text": "- - - - Từ các polyme trùng ngưng hoặc tái sắp xếp khác; từ nitrat xenlulo, các acetat xenlulo và các dẫn xuất hóa học khác của xenlulo, đã hóa dẻo"}
+{"id": "bieu:39173129#1", "text": "- - - - Loại khác"}
+{"id": "bieu:391732#1", "text": "- - Loại khác, chưa gia cố hoặc kết hợp với vật liệu khác, không kèm các phụ kiện:"}
+{"id": "bieu:39173210#1", "text": "- - - Vỏ xúc xích hoặc vỏ giăm bông"}
+{"id": "bieu:39173220#1", "text": "- - - Ống nhựa nhiệt dẻo dùng cho bếp ga(SEN)"}
+{"id": "bieu:3917329#1", "text": "- - - Loại khác:"}
+{"id": "bieu:3917329:td1#1", "text": "- - - - Được gia công hơn mức gia công bề mặt đơn thuần:"}
+{"id": "bieu:39173291#1", "text": "- - - - - Từ các polyme trùng hợp; từ nhựa phenolic hoặc nhựa amino; từ các dẫn xuất hóa học của cao su tự nhiên (SEN)"}
+{"id": "bieu:39173292#1", "text": "- - - - - Loại khác (SEN)"}
+{"id": "bieu:3917329:td2#1", "text": "- - - - Loại khác:"}
+{"id": "bieu:39173293#1", "text": "- - - - - Từ các polyme trùng hợp"}
+{"id": "bieu:39173294#1", "text": "- - - - - Từ nhựa amino hoặc nhựa phenolic; từ các dẫn xuất hóa học của cao su tự nhiên"}
+{"id": "bieu:39173295#1", "text": "- - - - - Từ các polyme trùng ngưng hoặc tái sắp xếp khác; từ sợi lưu hóa; từ nitrat xenlulo, các acetat xenlulo và các dẫn xuất hóa học khác của xenlulo, đã hóa dẻo"}
+{"id": "bieu:39173299#1", "text": "- - - - - Loại khác"}
+{"id": "bieu:391733#1", "text": "- - Loại khác, chưa được gia cố hoặc kết hợp với các vật liệu khác, có kèm các phụ kiện:"}
+{"id": "bieu:39173310#1", "text": "- - - Loại khác, được gia công hơn mức gia công bề mặt đơn thuần(SEN)"}
+{"id": "bieu:39173390#1", "text": "- - - Loại khác"}
+{"id": "bieu:391739#1", "text": "- - Loại khác:"}
+{"id": "bieu:3917391#1", "text": "- - - Được gia công hơn mức gia công bề mặt đơn thuần:"}
+{"id": "bieu:39173911#1", "text": "- - - - Từ các polyme trùng hợp; từ sợi lưu hóa (SEN)"}
+{"id": "bieu:39173912#1", "text": "- - - - Từ nhựa phenolic hoặc nhựa amino; từ các dẫn xuất hóa học của cao su tự nhiên (SEN)"}
+{"id": "bieu:39173919#1", "text": "- - - - Loại khác (SEN)"}
+{"id": "bieu:3917399#1", "text": "- - - Loại khác:"}
+{"id": "bieu:39173991#1", "text": "- - - - Từ các polyme trùng hợp; từ sợi lưu hóa"}
+{"id": "bieu:39173992#1", "text": "- - - - Từ nhựa phenolic hoặc nhựa amino; từ các dẫn xuất hóa học của cao su tự nhiên"}
+{"id": "bieu:39173993#1", "text": "- - - - Từ các polyme trùng ngưng hoặc tái sắp xếp khác"}
+{"id": "bieu:39173994#1", "text": "- - - - Từ nitrat xenlulo, các acetat xenlulo và các dẫn xuất hóa học khác của xenlulo, đã hóa dẻo"}
+{"id": "bieu:39173999#1", "text": "- - - - Loại khác"}
+{"id": "bieu:391740#1", "text": "- Các phụ kiện"}
+{"id": "bieu:39174000#1", "text": "- Các phụ kiện"}
+{"id": "bieu:3918#1", "text": "Tấm trải sàn bằng plastic, có hoặc không tự dính, dạng cuộn hoặc dạng tấm rời để ghép; tấm phủ tường hoặc phủ trần bằng plastic, như đã nêu trong Chú giải 9 của Chương này"}
+{"id": "bieu:391810#1", "text": "- Từ các polyme từ vinyl clorua:"}
+{"id": "bieu:3918101#1", "text": "- - Tấm trải sàn:"}
+{"id": "bieu:39181011#1", "text": "- - - Dạng tấm rời để ghép"}
+{"id": "bieu:39181019#1", "text": "- - - Loại khác"}
+{"id": "bieu:39181090#1", "text": "- - Loại khác"}
+{"id": "bieu:391890#1", "text": "- Từ plastic khác:"}
+{"id": "bieu:3918901#1", "text": "- - Tấm trải sàn:"}
+{"id": "bieu:39189011#1", "text": "- - - Dạng tấm rời để ghép, bằng polyetylen"}
+{"id": "bieu:39189013#1", "text": "- - - Loại khác, bằng polyetylen"}
+{"id": "bieu:39189014#1", "text": "- - - Từ các dẫn xuất hóa học của cao su tự nhiên"}
+{"id": "bieu:39189015#1", "text": "- - - Từ các polyme trùng hợp khác; từ các polyme trùng ngưng hoặc tái sắp xếp; từ nitrat xenlulo, acetat xenlulo hoặc các dẫn xuất hóa học khác của xenlulo, đã hóa dẻo"}
+{"id": "bieu:39189016#1", "text": "- - - Từ sợi lưu hóa"}
+{"id": "bieu:39189019#1", "text": "- - - Loại khác"}
+{"id": "bieu:3918909#1", "text": "- - Loại khác:"}
+{"id": "bieu:39189091#1", "text": "- - - Từ polyetylen"}
+{"id": "bieu:39189092#1", "text": "- - - Từ các dẫn xuất hóa học của cao su tự nhiên"}
+{"id": "bieu:39189093#1", "text": "- - - Từ các polyme trùng hợp khác; từ các polyme trùng ngưng hoặc tái sắp xếp; từ nitrat xenlulo, acetat xenlulo hoặc các dẫn xuất hóa học khác của xenlulo, đã hóa dẻo"}
+{"id": "bieu:39189094#1", "text": "- - - Từ sợi lưu hóa"}
+{"id": "bieu:39189099#1", "text": "- - - Loại khác"}
+{"id": "bieu:3919#1", "text": "Tấm, phiến, màng, lá, băng, dải và các hình dạng phẳng khác tự dính, bằng plastic, có hoặc không ở dạng cuộn"}
+{"id": "bieu:391910#1", "text": "- Ở dạng cuộn có chiều rộng không quá 20 cm:"}
+{"id": "bieu:39191010#1", "text": "- - Từ các polyme từ vinyl clorua"}
+{"id": "bieu:39191020#1", "text": "- - Từ polyetylen"}
+{"id": "bieu:3919109#1", "text": "- - Loại khác:"}
+{"id": "bieu:39191091#1", "text": "- - - Từ các protein đã làm cứng hoặc các dẫn xuất hóa học của cao su tự nhiên"}
+{"id": "bieu:39191092#1", "text": "- - - Từ các polyme trùng hợp; từ các polyme trùng ngưng hoặc tái sắp xếp; từ nitrat xenlulo, các acetat xenlulo và các dẫn xuất hóa học khác của xenlulo, đã hóa dẻo"}
+{"id": "bieu:39191099#1", "text": "- - - Loại khác"}
+{"id": "bieu:391990#1", "text": "- Loại khác:"}
+{"id": "bieu:39199010#1", "text": "- - Từ các polyme từ vinyl clorua"}
+{"id": "bieu:39199020#1", "text": "- - Từ protein đã được làm cứng"}
+{"id": "bieu:3919909#1", "text": "- - Loại khác:"}
+{"id": "bieu:39199091#1", "text": "- - - Từ các dẫn xuất hóa học của cao su tự nhiên"}
+{"id": "bieu:39199092#1", "text": "- - - Từ các polyme trùng hợp; từ các polyme trùng ngưng hoặc tái sắp xếp; từ nitrat xenlulo, các acetat xenlulo và các dẫn xuất hóa học khác của xenlulo, đã hóa dẻo"}
+{"id": "bieu:39199099#1", "text": "- - - Loại khác"}
+{"id": "bieu:3920#1", "text": "Tấm, phiến, màng, lá và dải khác, bằng plastic, không xốp và chưa được gia cố, chưa gắn lớp mặt, chưa được bổ trợ hoặc chưa được kết hợp tương tự với các vật liệu khác"}
+{"id": "bieu:392010#1", "text": "- Từ các polyme từ etylen:"}
+{"id": "bieu:3920101#1", "text": "- - Dạng tấm và phiến (SEN):"}
+{"id": "bieu:39201011#1", "text": "- - - Loại cứng (SEN)"}
+{"id": "bieu:39201019#1", "text": "- - - Loại khác"}
+{"id": "bieu:39201090#1", "text": "- - Loại khác"}
+{"id": "bieu:392020#1", "text": "- Từ các polyme từ propylen:"}
+{"id": "bieu:39202010#1", "text": "- - Màng polypropylen định hướng hai chiều (BOPP) (SEN)"}
+{"id": "bieu:3920209#1", "text": "- - Loại khác:"}
+{"id": "bieu:39202091#1", "text": "- - - Dạng tấm và phiến (SEN)"}
+{"id": "bieu:39202099#1", "text": "- - - Loại khác"}
+{"id": "bieu:392030#1", "text": "- Từ các polyme từ styren:"}
+{"id": "bieu:39203020#1", "text": "- - Tấm Acrylonitril butadien styren (ABS) sử dụng trong sản xuất tủ lạnh"}
+{"id": "bieu:3920309#1", "text": "- - Loại khác:"}
+{"id": "bieu:39203091#1", "text": "- - - Dạng tấm và phiến, loại cứng(SEN)"}
+{"id": "bieu:39203092#1", "text": "- - - Loại khác, dạng tấm và phiến (SEN)"}
+{"id": "bieu:39203099#1", "text": "- - - Loại khác"}
+{"id": "bieu:39204#1", "text": "- Từ các polyme từ vinyl clorua:"}
+{"id": "bieu:392043#1", "text": "- - Có hàm lượng chất hóa dẻo không dưới 6% tính theo trọng lượng:"}
+{"id": "bieu:39204310#1", "text": "- - - Dạng tấm và phiến (SEN)"}
+{"id": "bieu:39204390#1", "text": "- - - Loại khác"}
+{"id": "bieu:392049#1", "text": "- - Loại khác"}
+{"id": "bieu:39204900#1", "text": "- - Loại khác"}
+{"id": "bieu:39205#1", "text": "- Từ các polyme acrylic:"}
+{"id": "bieu:392051#1", "text": "- - Từ poly(metyl metacrylat):"}
+{"id": "bieu:3920511#1", "text": "- - - Dạng tấm và phiến (SEN):"}
+{"id": "bieu:39205111#1", "text": "- - - - Loại cứng(SEN)"}
+{"id": "bieu:39205119#1", "text": "- - - - Loại khác"}
+{"id": "bieu:39205190#1", "text": "- - - Loại khác"}
+{"id": "bieu:392059#1", "text": "- - Loại khác:"}
+{"id": "bieu:3920591#1", "text": "- - - Dạng tấm và phiến (SEN):"}
+{"id": "bieu:39205911#1", "text": "- - - - Loại cứng(SEN)"}
+{"id": "bieu:39205919#1", "text": "- - - - Loại khác"}
+{"id": "bieu:39205990#1", "text": "- - - Loại khác"}
+{"id": "bieu:39206#1", "text": "- Từ các polycarbonat, nhựa alkyd, các este polyallyl hoặc các polyeste khác:"}
+{"id": "bieu:392061#1", "text": "- - Từ các polycarbonat:"}
+{"id": "bieu:39206110#1", "text": "- - - Dạng tấm và phiến (SEN)"}
+{"id": "bieu:39206190#1", "text": "- - - Loại khác"}
+{"id": "bieu:392062#1", "text": "- - Từ poly(etylen terephtalat):"}
+{"id": "bieu:39206210#1", "text": "- - - Dạng tấm và phiến (SEN)"}
+{"id": "bieu:3920629#1", "text": "- - - Loại khác:"}
+{"id": "bieu:39206291#1", "text": "- - - - Màng bảo vệ chắn ánh sáng mặt trời (SEN)"}
+{"id": "bieu:39206299#1", "text": "- - - - Loại khác"}
+{"id": "bieu:392063#1", "text": "- - Từ các polyeste chưa no:"}
+{"id": "bieu:39206310#1", "text": "- - - Dạng tấm và phiến (SEN)"}
+{"id": "bieu:39206390#1", "text": "- - - Loại khác"}
+{"id": "bieu:392069#1", "text": "- - Từ các polyeste khác:"}
+{"id": "bieu:39206910#1", "text": "- - - Dạng tấm và phiến (SEN)"}
+{"id": "bieu:39206990#1", "text": "- - - Loại khác"}
+{"id": "bieu:39207#1", "text": "- Từ xenlulo hoặc các dẫn xuất hóa học của nó:"}
+{"id": "bieu:392071#1", "text": "- - Từ xenlulo tái sinh:"}
+{"id": "bieu:39207110#1", "text": "- - - Màng xenlophan"}
+{"id": "bieu:3920719#1", "text": "- - - Loại khác:"}
+{"id": "bieu:39207191#1", "text": "- - - - Dạng phiến (sheets) đã in"}
+{"id": "bieu:39207199#1", "text": "- - - - Loại khác"}
+{"id": "bieu:392073#1", "text": "- - Từ xenlulo axetat"}
+{"id": "bieu:39207300#1", "text": "- - Từ xenlulo axetat"}
+{"id": "bieu:392079#1", "text": "- - Từ các dẫn xuất xenlulo khác:"}
+{"id": "bieu:39207910#1", "text": "- - - Từ nitrocellulose (thuốc nổ bông)"}
+{"id": "bieu:39207920#1", "text": "- - - Từ sợi lưu hóa"}
+{"id": "bieu:3920799#1", "text": "- - - Loại khác:"}
+{"id": "bieu:39207991#1", "text": "- - - - Dạng tấm và phiến (SEN)"}
+{"id": "bieu:39207999#1", "text": "- - - - Loại khác"}
+{"id": "bieu:39209#1", "text": "- Từ plastic khác:"}
+{"id": "bieu:392091#1", "text": "- - Từ poly(vinyl butyral):"}
+{"id": "bieu:39209110#1", "text": "- - - Màng dùng làm kính an toàn, độ dày trên 0,38 mm nhưng không quá 0,76 mm, và chiều rộng không quá 2 m"}
+{"id": "bieu:3920919#1", "text": "- - - Loại khác:"}
+{"id": "bieu:39209191#1", "text": "- - - - Dạng tấm và phiến (SEN)"}
+{"id": "bieu:39209199#1", "text": "- - - - Loại khác"}
+{"id": "bieu:392092#1", "text": "- - Từ các polyamide:"}
+{"id": "bieu:39209210#1", "text": "- - - Từ polyamide-6"}
+{"id": "bieu:3920929#1", "text": "- - - Loại khác:"}
+{"id": "bieu:39209291#1", "text": "- - - - Dạng tấm và phiến (SEN)"}
+{"id": "bieu:39209299#1", "text": "- - - - Loại khác"}
+{"id": "bieu:392093#1", "text": "- - Từ nhựa amino:"}
+{"id": "bieu:39209310#1", "text": "- - - Dạng tấm và phiến (SEN)"}
+{"id": "bieu:39209390#1", "text": "- - - Loại khác"}
+{"id": "bieu:392094#1", "text": "- - Từ nhựa phenolic:"}
+{"id": "bieu:39209410#1", "text": "- - - Dạng tấm phenol formaldehyt (bakelit)"}
+{"id": "bieu:3920949#1", "text": "- - - Loại khác:"}
+{"id": "bieu:39209491#1", "text": "- - - - Dạng tấm và phiến (SEN)"}
+{"id": "bieu:39209499#1", "text": "- - - - Loại khác"}
+{"id": "bieu:392099#1", "text": "- - Từ plastic khác:"}
+{"id": "bieu:39209910#1", "text": "- - - Từ protein đã được làm cứng; từ dẫn xuất hóa học của cao su tự nhiên"}
+{"id": "bieu:3920992#1", "text": "- - - Từ các polyme trùng hợp:"}
+{"id": "bieu:39209921#1", "text": "- - - - Dạng tấm và phiến (SEN)"}
+{"id": "bieu:39209929#1", "text": "- - - - Loại khác"}
+{"id": "bieu:3920993#1", "text": "- - - Từ các polyme trùng ngưng hoặc tái sắp xếp:"}
+{"id": "bieu:39209931#1", "text": "- - - - Dạng tấm và phiến (SEN)"}
+{"id": "bieu:39209939#1", "text": "- - - - Loại khác"}
+{"id": "bieu:39209990#1", "text": "- - - Loại khác"}
+{"id": "bieu:3921#1", "text": "Tấm, phiến, màng, lá và dải khác, bằng plastic"}
+{"id": "bieu:39211#1", "text": "- Loại xốp:"}
+{"id": "bieu:392111#1", "text": "- - Từ các polyme từ styren:"}
+{"id": "bieu:3921112#1", "text": "- - - Cứng:"}
+{"id": "bieu:39211121#1", "text": "- - - - Dạng tấm và phiến (SEN)"}
+{"id": "bieu:39211129#1", "text": "- - - - Loại khác"}
+{"id": "bieu:3921119#1", "text": "- - - Loại khác:"}
+{"id": "bieu:39211191#1", "text": "- - - - Dạng tấm và phiến (SEN)"}
+{"id": "bieu:39211192#1", "text": "- - - - Dạng màng (SEN)"}
+{"id": "bieu:39211199#1", "text": "- - - - Loại khác"}
+{"id": "bieu:392112#1", "text": "- - Từ các polyme từ vinyl clorua"}
+{"id": "bieu:39211200#1", "text": "- - Từ các polyme từ vinyl clorua"}
+{"id": "bieu:392113#1", "text": "- - Từ các polyurethan:"}
+{"id": "bieu:3921131#1", "text": "- - - Cứng:"}
+{"id": "bieu:39211311#1", "text": "- - - - Dạng tấm và phiến (SEN)"}
+{"id": "bieu:39211319#1", "text": "- - - - Loại khác"}
+{"id": "bieu:3921139#1", "text": "- - - Loại khác:"}
+{"id": "bieu:39211391#1", "text": "- - - - Dạng tấm và phiến (SEN)"}
+{"id": "bieu:39211392#1", "text": "- - - - Dạng màng (SEN)"}
+{"id": "bieu:39211399#1", "text": "- - - - Loại khác"}
+{"id": "bieu:392114#1", "text": "- - Từ xenlulo tái sinh:"}
+{"id": "bieu:3921142#1", "text": "- - - Cứng:"}
+{"id": "bieu:39211421#1", "text": "- - - - Dạng tấm và phiến (SEN)"}
+{"id": "bieu:39211429#1", "text": "- - - - Loại khác"}
+{"id": "bieu:3921149#1", "text": "- - - Loại khác:"}
+{"id": "bieu:39211491#1", "text": "- - - - Dạng tấm và phiến (SEN)"}
+{"id": "bieu:39211492#1", "text": "- - - - Dạng màng (SEN)"}
+{"id": "bieu:39211499#1", "text": "- - - - Loại khác"}
+{"id": "bieu:392119#1", "text": "- - Từ plastic khác:"}
+{"id": "bieu:3921191#1", "text": "- - - Dạng tấm và phiến (SEN) từ các sản phẩm polyme trùng hợp:"}
+{"id": "bieu:39211911#1", "text": "- - - - Từ polypropylen"}
+{"id": "bieu:39211912#1", "text": "- - - - Từ polyetylen"}
+{"id": "bieu:39211919#1", "text": "- - - - Loại khác"}
+{"id": "bieu:3921193#1", "text": "- - - Dạng tấm và phiến(SEN) từ các sản phẩm polyme trùng ngưng hoặc tái sắp xếp:"}
+{"id": "bieu:39211931#1", "text": "- - - - Từ các polycarbonat"}
+{"id": "bieu:39211939#1", "text": "- - - - Loại khác"}
+{"id": "bieu:39211940#1", "text": "- - - Dạng tấm và phiến(SEN) từ xenlulo hoặc từ các dẫn xuất hóa học của chúng, hoặc từ sợi lưu hóa"}
+{"id": "bieu:39211950#1", "text": "- - - Dạng tấm và phiến(SEN) từ các protein được làm cứng, hoặc từ các dẫn xuất hóa học của cao su tự nhiên"}
+{"id": "bieu:3921196#1", "text": "- - - Dạng màng và lá (SEN):"}
+{"id": "bieu:39211961#1", "text": "- - - - Từ nitrocellulose (thuốc nổ bông)"}
+{"id": "bieu:39211962#1", "text": "- - - - Từ các protein đã làm cứng; từ các dẫn xuất hóa học của cao su tự nhiên"}
+{"id": "bieu:39211969#1", "text": "- - - - Loại khác"}
+{"id": "bieu:3921199#1", "text": "- - - Loại khác:"}
+{"id": "bieu:39211993#1", "text": "- - - - Từ nitrocellulose (thuốc nổ bông)"}
+{"id": "bieu:39211994#1", "text": "- - - - Từ các protein đã làm cứng; từ các dẫn xuất hóa học của cao su tự nhiên"}
+{"id": "bieu:39211999#1", "text": "- - - - Loại khác"}
+{"id": "bieu:392190#1", "text": "- Loại khác:"}
+{"id": "bieu:39219010#1", "text": "- - Từ sợi lưu hóa"}
+{"id": "bieu:39219020#1", "text": "- - Từ các protein đã được làm cứng"}
+{"id": "bieu:39219030#1", "text": "- - Từ các dẫn xuất hóa học của cao su tự nhiên"}
+{"id": "bieu:3921904#1", "text": "- - Từ các polyme trùng ngưng hoặc tái sắp xếp:"}
+{"id": "bieu:39219041#1", "text": "- - - Dạng tấm và phiến (SEN)"}
+{"id": "bieu:39219042#1", "text": "- - - Dạng màng (SEN)"}
+{"id": "bieu:39219043#1", "text": "- - - Dạng dải có ép vật liệu dệt"}
+{"id": "bieu:39219049#1", "text": "- - - Loại khác"}
+{"id": "bieu:39219050#1", "text": "- - Từ xenlulo tái sinh"}
+{"id": "bieu:39219060#1", "text": "- - Từ xenlulo khác hoặc các dẫn xuất hóa học của nó"}
+{"id": "bieu:39219070#1", "text": "- - Từ các polyme trùng hợp"}
+{"id": "bieu:39219090#1", "text": "- - Loại khác"}
+{"id": "bieu:3922#1", "text": "Bồn tắm, bồn tắm vòi sen, bồn rửa, chậu rửa, bệ rửa vệ sinh (bidets), bệ và nắp xí bệt, bình xả nước và các thiết bị vệ sinh tương tự, bằng plastic"}
+{"id": "bieu:392210#1", "text": "- Bồn tắm, bồn tắm vòi sen, bồn rửa và chậu rửa:"}
+{"id": "bieu:3922101#1", "text": "- - Bồn tắm:"}
+{"id": "bieu:39221011#1", "text": "- - - Bồn tắm có hình dạng bên trong là hình chữ nhật hoặc hình thuôn (oblong)"}
+{"id": "bieu:39221019#1", "text": "- - - Loại khác"}
+{"id": "bieu:39221090#1", "text": "- - Loại khác"}
+{"id": "bieu:392220#1", "text": "- Bệ và nắp xí bệt"}
+{"id": "bieu:39222000#1", "text": "- Bệ và nắp xí bệt"}
+{"id": "bieu:392290#1", "text": "- Loại khác:"}
+{"id": "bieu:3922901#1", "text": "- - Bệ rửa, bình xả nước và bệ tiểu:"}
+{"id": "bieu:39229011#1", "text": "- - - Bộ phận của bình xả nước(SEN)"}
+{"id": "bieu:39229012#1", "text": "- - - Bình xả nước đã lắp sẵn các bộ phận(SEN)"}
+{"id": "bieu:39229019#1", "text": "- - - Loại khác"}
+{"id": "bieu:39229090#1", "text": "- - Loại khác"}
+{"id": "bieu:3923#1", "text": "Các sản phẩm dùng trong vận chuyển hoặc đóng gói hàng hóa, bằng plastic; nút, nắp, mũ van và các loại nút đậy khác, bằng plastic"}
+{"id": "bieu:392310#1", "text": "- Hộp, hòm, thùng thưa và các loại tương tự:"}
+{"id": "bieu:39231010#1", "text": "- - Hộp đựng phim, băng từ và đĩa quang"}
+{"id": "bieu:39231020#1", "text": "- - Loại khác, có hình dạng đặc biệt hoặc thích hợp để vận chuyển hoặc đóng gói các tấm bán dẫn mỏng, màn hoặc lưới quang (SEN)"}
+{"id": "bieu:39231090#1", "text": "- - Loại khác"}
+{"id": "bieu:39232#1", "text": "- Bao và túi (kể cả loại hình nón):"}
+{"id": "bieu:392321#1", "text": "- - Từ các polyme từ etylen:"}
+{"id": "bieu:3923211#1", "text": "- - - Túi vô trùng được gia cố bằng lá nhôm (trừ túi đáy nở-retort):"}
+{"id": "bieu:39232111#1", "text": "- - - - Có chiều rộng từ 315 mm trở lên và có chiều dài từ 410 mm trở lên, gắn với nắp đệm kín"}
+{"id": "bieu:39232119#1", "text": "- - - - Loại khác"}
+{"id": "bieu:3923219#1", "text": "- - - Loại khác:"}
+{"id": "bieu:39232191#1", "text": "- - - - Túi vô trùng không được gia cố bằng lá nhôm (trừ túi đáy nở-retort), chiều rộng từ 315 mm trở lên và chiều dài từ 410 mm trở lên, gắn với nắp đệm kín(SEN)"}
+{"id": "bieu:39232199#1", "text": "- - - - Loại khác"}
+{"id": "bieu:392329#1", "text": "- - Từ plastic khác:"}
+{"id": "bieu:39232910#1", "text": "- - - Túi vô trùng đã hoặc chưa gia cố bằng lá nhôm (trừ túi đáy nở-retort), chiều rộng từ 315 mm trở lên và chiều dài từ 410 mm trở lên, gắn với nắp đệm kín"}
+{"id": "bieu:39232990#1", "text": "- - - Loại khác"}
+{"id": "bieu:392330#1", "text": "- Bình, chai, lọ, bình thót cổ và các sản phẩm tương tự:"}
+{"id": "bieu:39233020#1", "text": "- - Bình chứa nhiều lớp được gia cố bằng sợi thủy tinh, dùng cho khí nén hoặc khí hóa lỏng(SEN)"}
+{"id": "bieu:39233090#1", "text": "- - Loại khác"}
+{"id": "bieu:392340#1", "text": "- Suốt chỉ, ống chỉ, lõi và các vật phẩm tương tự:"}
+{"id": "bieu:39234010#1", "text": "- - Loại phù hợp sử dụng với máy móc thuộc nhóm 84.44, 84.45 hoặc 84.48(SEN)"}
+{"id": "bieu:39234090#1", "text": "- - Loại khác"}
+{"id": "bieu:392350#1", "text": "- Nút, nắp, mũ van và các nút đậy khác"}
+{"id": "bieu:39235000#1", "text": "- Nút, nắp, mũ van và các nút đậy khác"}
+{"id": "bieu:392390#1", "text": "- Loại khác:"}
+{"id": "bieu:39239010#1", "text": "- - Tuýp để đựng kem đánh răng"}
+{"id": "bieu:39239090#1", "text": "- - Loại khác"}
+{"id": "bieu:3924#1", "text": "Bộ đồ ăn, bộ đồ dùng nhà bếp, các sản phẩm gia dụng khác và các sản phẩm phục vụ vệ sinh, bằng plastic"}
+{"id": "bieu:392410#1", "text": "- Bộ đồ ăn và bộ đồ dùng nhà bếp:"}
+{"id": "bieu:39241010#1", "text": "- - Từ melamin"}
+{"id": "bieu:3924109#1", "text": "- - Loại khác:"}
+{"id": "bieu:39241091#1", "text": "- - - Bình cho trẻ em ăn"}
+{"id": "bieu:39241099#1", "text": "- - - Loại khác"}
+{"id": "bieu:392490#1", "text": "- Loại khác:"}
+{"id": "bieu:39249010#1", "text": "- - Bô để giường bệnh, bô đi tiểu (loại xách tay được) hoặc bô để phòng ngủ(SEN)"}
+{"id": "bieu:39249020#1", "text": "- - Miếng tạo dáng núm vú, miếng bảo vệ đầu ngực, núm trợ ti, phễu vắt sữa bằng tay(SEN)"}
+{"id": "bieu:39249030#1", "text": "- - Bộ câu sữa"}
+{"id": "bieu:39249090#1", "text": "- - Loại khác"}
+{"id": "bieu:3925#1", "text": "Đồ vật bằng plastic dùng trong xây lắp, chưa được chi tiết hoặc ghi ở nơi khác"}
+{"id": "bieu:392510#1", "text": "- Thùng chứa, bể và các loại đồ chứa đựng tương tự, dung tích trên 300 lít"}
+{"id": "bieu:39251000#1", "text": "- Thùng chứa, bể và các loại đồ chứa đựng tương tự, dung tích trên 300 lít"}
+{"id": "bieu:392520#1", "text": "- Cửa ra vào, cửa sổ và khung của chúng và ngưỡng cửa ra vào"}
+{"id": "bieu:39252000#1", "text": "- Cửa ra vào, cửa sổ và khung của chúng và ngưỡng cửa ra vào"}
+{"id": "bieu:392530#1", "text": "- Cửa chớp, mành che (kể cả mành chớp lật) và các sản phẩm tương tự và các bộ phận của nó"}
+{"id": "bieu:39253000#1", "text": "- Cửa chớp, mành che (kể cả mành chớp lật) và các sản phẩm tương tự và các bộ phận của nó"}
+{"id": "bieu:392590#1", "text": "- Loại khác"}
+{"id": "bieu:39259000#1", "text": "- Loại khác"}
+{"id": "bieu:3926#1", "text": "Các sản phẩm khác bằng plastic và các sản phẩm bằng các vật liệu khác của các nhóm từ 39.01 đến 39.14"}
+{"id": "bieu:392610#1", "text": "- Đồ dùng trong văn phòng hoặc trường học"}
+{"id": "bieu:39261000#1", "text": "- Đồ dùng trong văn phòng hoặc trường học"}
+{"id": "bieu:392620#1", "text": "- Hàng may mặc và đồ phụ trợ may mặc (kể cả găng tay, găng hở ngón và găng bao tay):"}
+{"id": "bieu:39262010#1", "text": "- - Găng tay; tạp dề; yếm cho trẻ em (SEN)"}
+{"id": "bieu:39262020#1", "text": "- - Miếng đệm và miếng bảo vệ vai (SEN)"}
+{"id": "bieu:39262030#1", "text": "- - Lót, đệm khác cho các sản phẩm may mặc hoặc cho các đồ phụ trợ của quần áo"}
+{"id": "bieu:39262060#1", "text": "- - Hàng may mặc dùng để chống các chất hóa học, phóng xạ hoặc chống cháy"}
+{"id": "bieu:39262090#1", "text": "- - Loại khác"}
+{"id": "bieu:392630#1", "text": "- Phụ kiện lắp vào đồ nội thất, trên thân xe (coachwork) hoặc các loại tương tự"}
+{"id": "bieu:39263000#1", "text": "- Phụ kiện lắp vào đồ nội thất, trên thân xe (coachwork) hoặc các loại tương tự"}
+{"id": "bieu:392640#1", "text": "- Tượng nhỏ và các đồ trang trí khác"}
+{"id": "bieu:39264000#1", "text": "- Tượng nhỏ và các đồ trang trí khác"}
+{"id": "bieu:392690#1", "text": "- Loại khác:"}
+{"id": "bieu:39269010#1", "text": "- - Phao cho lưới đánh cá"}
+{"id": "bieu:39269020#1", "text": "- - Quạt và màn che kéo bằng tay, khung và tay cầm, quai kèm theo, và các bộ phận của chúng"}
+{"id": "bieu:3926903#1", "text": "- - Các sản phẩm vệ sinh, y tế và phẫu thuật:"}
+{"id": "bieu:39269032#1", "text": "- - - Khuôn plastic lấy dấu răng"}
+{"id": "bieu:39269039#1", "text": "- - - Loại khác"}
+{"id": "bieu:3926904#1", "text": "- - Các thiết bị, dụng cụ an toàn và bảo vệ:"}
+{"id": "bieu:39269041#1", "text": "- - - Lá chắn bảo vệ của cảnh sát"}
+{"id": "bieu:39269042#1", "text": "- - - Mặt nạ bảo hộ sử dụng khi hàn và trong các công việc tương tự(SEN)"}
+{"id": "bieu:39269044#1", "text": "- - - Đệm cứu sinh dùng để bảo vệ người ngã từ trên cao xuống"}
+{"id": "bieu:39269049#1", "text": "- - - Loại khác"}
+{"id": "bieu:3926905#1", "text": "- - Các sản phẩm dùng cho công nghiệp:"}
+{"id": "bieu:39269053#1", "text": "- - - Băng truyền (dây curoa) hoặc đai truyền hoặc băng tải hoặc đai tải"}
+{"id": "bieu:39269055#1", "text": "- - - Móc hình chữ J hoặc khối chùm bằng plastic dùng cho ngòi nổ, kíp nổ(SEN)"}
+{"id": "bieu:39269059#1", "text": "- - - Loại khác"}
+{"id": "bieu:39269060#1", "text": "- - Dụng cụ cho gia cầm ăn"}
+{"id": "bieu:3926908#1", "text": "- - Tấm thẻ để trình bày đồ nữ trang hoặc những đồ vật nhỏ để trang điểm cá nhân; chuỗi hạt; phom giày:"}
+{"id": "bieu:39269081#1", "text": "- - - Khuôn (phom) giày"}
+{"id": "bieu:39269082#1", "text": "- - - Chuỗi hạt cầu nguyện(SEN)"}
+{"id": "bieu:39269089#1", "text": "- - - Loại khác"}
+{"id": "bieu:3926909#1", "text": "- - Loại khác:"}
+{"id": "bieu:39269091#1", "text": "- - - Loại dùng để chứa ngũ cốc(SEN)"}
+{"id": "bieu:39269092#1", "text": "- - - Vỏ viên nhộng loại dùng để làm thuốc"}
+{"id": "bieu:39269093#1", "text": "- - - Khóa, khóa điều chỉnh, móc treo và nút chặn dây (SEN)"}
+{"id": "bieu:39269099#1", "text": "- - - Loại khác"}
