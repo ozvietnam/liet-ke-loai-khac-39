@@ -28,3 +28,6 @@ Việc của bạn: với MỖI dòng của phần được giao, liệt kê 2�
 
 ## Vòng phản biện (khi QT giao)
 Người phản biện phải chạy DÒNG mô hình khác người soạn. Thêm vào mỗi dòng khối `"phanBien":{"nguoiPhanBien":"gemini-4-<dòng>-high","ketLuan":"GIU"|"SUA","lyDo":"…","boHang":[{"ten":"<trùng tên hàng>","lyDo":"…"}],"hangThem":[<như hang>]}`. Không sửa trường cũ.
+
+## Vòng chốt (khi QT giao)
+Người soạn (cùng DÒNG mô hình với `moHinh`) đọc lại các dòng có phanBien.ketLuan = SUA và thêm `"chotNguoiDoc":{"nguoiChot":"gemini-4-<dòng>-high","dongYPhanBien":true|false,"lyDo":"…"}`. Bác phản biện nếu hàng thêm/bỏ không có câu luật nguyên văn chống đỡ. Dòng GIU không cần chốt. Không sửa trường cũ.

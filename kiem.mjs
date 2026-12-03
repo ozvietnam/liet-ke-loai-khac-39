@@ -54,6 +54,12 @@ for (const p of phans) {
       for (const [j, h] of (pb.hangThem || []).entries()) kiemHang(`${o} hàng thêm ${j + 1}`, h, m);
       if (pb.ketLuan === "SUA" && !((pb.boHang || []).length || (pb.hangThem || []).length)) loi.push(`${o}: SUA phải có boHang hoặc hangThem`);
     }
+    if (r.chotNguoiDoc !== undefined) {
+      const c = r.chotNguoiDoc || {};
+      if (dong(c.nguoiChot) !== dong(r.moHinh)) loi.push(`${o}: chotNguoiDoc.nguoiChot phải cùng dòng người soạn (${r.moHinh})`);
+      if (typeof c.dongYPhanBien !== "boolean" || !c.lyDo) loi.push(`${o}: chotNguoiDoc cần dongYPhanBien (true/false) và lyDo`);
+      if (r.phanBien === undefined) loi.push(`${o}: chưa có phanBien thì chưa chốt`);
+    }
   }
   tongDa += da.size;
 }
